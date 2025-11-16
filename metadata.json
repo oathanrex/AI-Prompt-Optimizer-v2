@@ -1,0 +1,5 @@
+{
+  "name": "AI Prompt Optimizer",
+  "description": "A fully client-side tool to refine and structure AI prompts for better clarity and performance. All optimizations happen offline in your browser, with no data ever leaving your device.",
+  "requestFramePermissions": []
+}
